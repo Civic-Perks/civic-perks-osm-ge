@@ -1,0 +1,120 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "GE",
+  "name": "Georgia"
+ },
+ "at": "2026-12-09T19:17:32Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 110800,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 9557,
+   "bytes": 899722,
+   "south": 40.6431,
+   "north": 41.5883
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 10437,
+   "bytes": 899759,
+   "south": 41.5883,
+   "north": 41.6466
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 9979,
+   "bytes": 899782,
+   "south": 41.6465,
+   "north": 41.6898
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 9646,
+   "bytes": 899804,
+   "south": 41.6897,
+   "north": 41.7082
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 9799,
+   "bytes": 899797,
+   "south": 41.7081,
+   "north": 41.7252
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 10120,
+   "bytes": 899746,
+   "south": 41.7251,
+   "north": 41.7725
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 9757,
+   "bytes": 899792,
+   "south": 41.7724,
+   "north": 41.8764
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 9149,
+   "bytes": 899734,
+   "south": 41.8763,
+   "north": 42.0431
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 9608,
+   "bytes": 899772,
+   "south": 42.043,
+   "north": 42.2614
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 9570,
+   "bytes": 899885,
+   "south": 42.2613,
+   "north": 42.5383
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 9229,
+   "bytes": 899801,
+   "south": 42.5383,
+   "north": 43.1368
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 3949,
+   "bytes": 430454,
+   "south": 43.1371,
+   "north": 44.1002
+  }
+ ],
+ "bytes": 10328048,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 6508,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 6508,
+    "bytes": 699362,
+    "south": 41.0936,
+    "north": 43.5827
+   }
+  ],
+  "bytes": 699362
+ },
+ "repository": "civic-perks-osm-ge",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
