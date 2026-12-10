@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.77,"west":43.08,"north":41.78,"east":43.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12211166093",41.77245,43.08088,"","amenity/ranger_station"],["way/1326503216",41.77254,43.0811,"Rangers hut","building/house"]]}
